@@ -15,5 +15,5 @@ Documentation for specific operations is available within BuildMaster or Otter o
 
 ### Tutorials
 
- - [Configuring a Loupe Issue Source](configuring-loupe-issue-source)
- - [Updating an Application Version's Metadata in a BuildMaster Plan](updating-a-version)
+ - [Configuring a Loupe Issue Source](configuring-a-loupe-issue-source)
+ - [Updating an Application Version's Metadata in a BuildMaster Deployment Plan](updating-an-application-versions-metadata)
