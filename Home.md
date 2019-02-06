@@ -15,5 +15,6 @@ Documentation for specific operations is available within BuildMaster or Otter o
 
 ### Tutorials
 
+ - [Configuring Loupe Resource Credentials / Connecting to Loupe](configuring-loupe-resource-credentials)
  - [Configuring a Loupe Issue Source](configuring-a-loupe-issue-source)
  - [Updating an Application Version's Metadata in a BuildMaster Deployment Plan](updating-an-application-versions-metadata)
